@@ -159,4 +159,12 @@ heroDay.textContent=T<1?"Starts "+fmt(1):T>45?"Plan finished":"Day "+T+" of 45";
 dashToday.innerHTML=`<div class="eyebrow">${T<1?"Up next · Day 1":T>45?"Plan ended · Day 45":"Today · Day "+n}</div><h2 class="tt">${esc(d[1])}</h2><div class="sub">${fmt(n)} · ${d[2]==="Revision"||d[2]==="Assessment"?d[2]:"Pages "+d[2]} · ${r.status}</div><div class="progressbar"><i style="width:${p}%"></i></div><div class="sub" style="margin-top:6px">${r.topics.length} of ${d[3].length} topics · ${r.blocks.length}/${blocks(d).length} plan blocks</div><div class="sub" style="margin:10px 0 16px">${esc(paceMsg.textContent)}${nw?" · "+nw+" weak topic(s) flagged":""}</div><button class="btn primary" data-d="${n}">Open today's plan →</button>`}
 show(VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"dashboard");
 render();
-</script></body></html>
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
+</body></html>
