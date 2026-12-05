@@ -1,9 +1,9 @@
-# MechPrep 45 — Mechanical Engineering Job Preparation Tracker
+# MechPrep — Mechanical Engineering Job Preparation Tracker
 
 A static, responsive web app for tracking a 45-day preparation plan based on the *Mechanical Engineering Job Preparation Notebook (2025)*.
 
 ## Features
-- 45-day schedule with chapter names, notebook page references, and topic-level checklists
+- 40-day schedule with chapter names, notebook page references, and topic-level checklists
 - Search topics and filter days
 - Track daily status, study hours, attempted/correct problems, confidence, and notes
 - Automatic progress dashboard
