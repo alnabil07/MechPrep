@@ -1,4 +1,4 @@
-const CACHE_NAME = "mechprep45-v2";
+const CACHE_NAME = "mechprep-v3";
 
 const FILES = [
   "./",
